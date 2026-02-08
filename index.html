@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Bank</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>🏦 Simple Banking App</h1>
+
+        <div class="balance">
+            Balance: ${{ "%.2f"|format(balance) }}
+        </div>
+
+        <form action="/deposit" method="post">
+            <input type="number" step="0.01" name="amount" placeholder="Deposit amount" required>
+            <button class="deposit">Deposit</button>
+        </form>
+
+        <form action="/withdraw" method="post">
+            <input type="number" step="0.01" name="amount" placeholder="Withdraw amount" required>
+            <button class="withdraw">Withdraw</button>
+        </form>
+    </div>
+</body>
+</html>
